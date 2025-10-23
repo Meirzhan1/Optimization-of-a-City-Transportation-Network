@@ -1,0 +1,191 @@
+{
+  "results": [
+    {
+      "graph_id": 1,
+      "input_stats": {
+        "vertices": 5,
+        "edges": 7},
+      "prim": {
+        "mst_edges": [
+          {"from": "A", "to": "C", "weight": 3},
+          {"from": "B", "to": "C", "weight": 2},
+          {"from": "B", "to": "D", "weight": 5},
+          {"from": "D", "to": "E", "weight": 6}
+        ],
+        "total_cost": 16,
+        "operations_count": 5,
+        "execution_time_ms": 3.488},
+      "kruskal": {
+        "mst_edges": [
+          {"from": "B", "to": "C", "weight": 2},
+          {"from": "A", "to": "C", "weight": 3},
+          {"from": "B", "to": "D", "weight": 5},
+          {"from": "D", "to": "E", "weight": 6}
+        ],
+        "total_cost": 16,
+        "operations_count": 7,
+        "execution_time_ms": 1.002}},
+    {
+      "graph_id": 2,
+      "input_stats": {
+        "vertices": 4,
+        "edges": 5},
+      "prim": {
+        "mst_edges": [
+          {"from": "A", "to": "B", "weight": 1},
+          {"from": "B", "to": "C", "weight": 2},
+          {"from": "C", "to": "D", "weight": 3}
+        ],
+        "total_cost": 6,
+        "operations_count": 3,
+        "execution_time_ms": 0.116},
+      "kruskal": {
+        "mst_edges": [
+          {"from": "A", "to": "B", "weight": 1},
+          {"from": "B", "to": "C", "weight": 2},
+          {"from": "C", "to": "D", "weight": 3}
+        ],
+        "total_cost": 6,
+        "operations_count": 5,
+        "execution_time_ms": 0.033}},
+    {
+      "graph_id": 3,
+      "input_stats": {
+        "vertices": 7,
+        "edges": 7},
+      "prim": {
+        "mst_edges": [
+          {"from": "A", "to": "B", "weight": 1},
+          {"from": "B", "to": "C", "weight": 2},
+          {"from": "C", "to": "D", "weight": 3},
+          {"from": "D", "to": "E", "weight": 4},
+          {"from": "E", "to": "F", "weight": 5},
+          {"from": "F", "to": "G", "weight": 6}
+        ],
+        "total_cost": 21,
+        "operations_count": 6,
+        "execution_time_ms": 0.062},
+      "kruskal": {
+        "mst_edges": [
+          {"from": "A", "to": "B", "weight": 1},
+          {"from": "B", "to": "C", "weight": 2},
+          {"from": "C", "to": "D", "weight": 3},
+          {"from": "D", "to": "E", "weight": 4},
+          {"from": "E", "to": "F", "weight": 5},
+          {"from": "F", "to": "G", "weight": 6}
+        ],
+        "total_cost": 21,
+        "operations_count": 7,
+        "execution_time_ms": 0.025}},
+    {
+      "graph_id": 4,
+      "input_stats": {
+        "vertices": 6,
+        "edges": 15},
+      "prim": {
+        "mst_edges": [
+          {"from": "A", "to": "B", "weight": 1},
+          {"from": "B", "to": "C", "weight": 2},
+          {"from": "C", "to": "D", "weight": 3},
+          {"from": "D", "to": "E", "weight": 4},
+          {"from": "A", "to": "F", "weight": 10}
+        ],
+        "total_cost": 20,
+        "operations_count": 10,
+        "execution_time_ms": 0.134},
+      "kruskal": {
+        "mst_edges": [
+          {"from": "A", "to": "B", "weight": 1},
+          {"from": "B", "to": "C", "weight": 2},
+          {"from": "C", "to": "D", "weight": 3},
+          {"from": "D", "to": "E", "weight": 4},
+          {"from": "A", "to": "F", "weight": 10}
+        ],
+        "total_cost": 20,
+        "operations_count": 15,
+        "execution_time_ms": 0.03}},
+    {
+      "graph_id": 5,
+      "input_stats": {
+        "vertices": 5,
+        "edges": 6},
+      "prim": {
+        "mst_edges": [
+          {"from": "A", "to": "E", "weight": 5},
+          {"from": "D", "to": "E", "weight": 1},
+          {"from": "B", "to": "D", "weight": 2},
+          {"from": "B", "to": "C", "weight": 1}
+        ],
+        "total_cost": 9,
+        "operations_count": 4,
+        "execution_time_ms": 0.03},
+      "kruskal": {
+        "mst_edges": [
+          {"from": "B", "to": "C", "weight": 1},
+          {"from": "D", "to": "E", "weight": 1},
+          {"from": "B", "to": "D", "weight": 2},
+          {"from": "A", "to": "E", "weight": 5}
+        ],
+        "total_cost": 9,
+        "operations_count": 6,
+        "execution_time_ms": 0.017}},
+    {
+      "graph_id": 6,
+      "input_stats": {
+        "vertices": 5,
+        "edges": 7},
+      "prim": {
+        "mst_edges": [
+          {"from": "A", "to": "C", "weight": 30},
+          {"from": "B", "to": "C", "weight": 20},
+          {"from": "B", "to": "D", "weight": 50},
+          {"from": "D", "to": "E", "weight": 60}
+        ],
+        "total_cost": 160,
+        "operations_count": 5,
+        "execution_time_ms": 0.032},
+      "kruskal": {
+        "mst_edges": [
+          {"from": "B", "to": "C", "weight": 20},
+          {"from": "A", "to": "C", "weight": 30},
+          {"from": "B", "to": "D", "weight": 50},
+          {"from": "D", "to": "E", "weight": 60}
+        ],
+        "total_cost": 160,
+        "operations_count": 7,
+        "execution_time_ms": 0.022}},
+    {
+      "graph_id": 7,
+      "input_stats": {
+        "vertices": 9,
+        "edges": 12},
+      "prim": {
+        "mst_edges": [
+          {"from": "A", "to": "B", "weight": 1},
+          {"from": "A", "to": "D", "weight": 4},
+          {"from": "D", "to": "E", "weight": 2},
+          {"from": "C", "to": "B", "weight": 10},
+          {"from": "C", "to": "F", "weight": 6},
+          {"from": "D", "to": "G", "weight": 13},
+          {"from": "G", "to": "H", "weight": 3},
+          {"from": "H", "to": "I", "weight": 12}
+        ],
+        "total_cost": 51,
+        "operations_count": 10,
+        "execution_time_ms": 0.08},
+      "kruskal": {
+        "mst_edges": [
+          {"from": "A", "to": "B", "weight": 1},
+          {"from": "D", "to": "E", "weight": 2},
+          {"from": "G", "to": "H", "weight": 3},
+          {"from": "A", "to": "D", "weight": 4},
+          {"from": "C", "to": "F", "weight": 6},
+          {"from": "C", "to": "B", "weight": 10},
+          {"from": "H", "to": "I", "weight": 12},
+          {"from": "D", "to": "G", "weight": 13}
+        ],
+        "total_cost": 51,
+        "operations_count": 12,
+        "execution_time_ms": 0.037}}
+  ]
+}
